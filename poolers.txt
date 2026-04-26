@@ -1,0 +1,1 @@
+['hierarchical', 'kmeans', 'dbscan', 'gmm_hard', 'gmm_soft', 'gmm_threshold']

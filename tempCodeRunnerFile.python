@@ -1,0 +1,10 @@
+# 查看 TabFQuad 的真实情况
+from datasets import load_dataset
+dataset = load_dataset("vidore/tabfquad_test_subsampled")
+print(f"测试集大小：{len(dataset['test'])}")
+
+# 统计唯一图像数
+images = set()
+for item in dataset['test']:
+    images.add(item['image_filename'])
+print(f"唯一图像数：{len(images)}")

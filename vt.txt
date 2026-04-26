@@ -1,0 +1,4 @@
+Poolers: ['hierarchical', 'kmeans', 'dbscan', 'gmm_hard', 'gmm_soft', 'gmm_threshold']
+Shape: torch.Size([64, 128])
+Max diff from hard: 0.00000000
+Mean cos sim with hard: 1.000000
